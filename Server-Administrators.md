@@ -1,0 +1,3 @@
+##Server Administrators
+
+To install Updatifier on your Sponge server, simply move the JAR into your `mods` folder. Plugin developers need to add support for Updatifier to their plugins in order for Updatifier to check for updates to that plugin. Updatifier is not required, meaning if you download a plugin that has support for Updatifier, and you do not have Updatifier installed, no errors will be thrown to the console.
