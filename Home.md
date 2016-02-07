@@ -25,6 +25,7 @@ To install Updatifier, simply download the latest release and place it in your `
 - Implement support for automatic downloads
 - Support for changelogs
 - Configuration file
+- Support for Ore
 
 ---
 
