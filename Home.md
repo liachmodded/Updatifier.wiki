@@ -29,8 +29,6 @@ To install Updatifier, simply download the latest release and place it in your `
 
 ---
 
-**Note:** Currently, Updatifier will check for updates to itself, an option to disable this will be added soon. 
-
 :inbox_tray: [**Download Updatifier**][1]
 
 :memo: [**Issue & Suggestions**][2]
