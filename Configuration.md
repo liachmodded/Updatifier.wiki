@@ -11,7 +11,7 @@ Blocked-Plugins {
 }
 ```
 
-changes to 
+Should be changed to
 
 ```groovy
 Blocked-Plugins {
