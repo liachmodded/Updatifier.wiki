@@ -19,3 +19,7 @@ Blocked-Plugins {
     EssentialCmds=true
 }
 ```
+
+---
+
+Updatifier uses [PluginMetrics](http://mcstats.org/) by Hidendra, and uses [Statslite](https://github.com/Minecrell/statslite) to send the data. If you wish to opt out, please edit the configuration file found in `config/mcstats.properties`.
