@@ -1,8 +1,8 @@
-##ToDo List
+##ToDo
 
-Planned Changes & Assigned Developer
-
-- [ ] Allow version checking based on commit hash
-- [ ] Automatic downloads of plugins ([@Flibio](https://github.com/Flibio))
-- [ ] Support for changelogs to be displayed with update ([@Flibio](https://github.com/Flibio))
-- [ ] API improvements
+| Feature                                       | Developer  | Milestone |
+|-----------------------------------------------|------------|-----------|
+| Version checking based on commit hash         | Unassigned | N/A       |
+| Automatic plugin downloads                    | Flibio     | v1.2.0    |
+| Changelogs displayed with update notification | Flibio     | v1.2.0    |
+| API improvements                              | Unassigned | N/A       |
