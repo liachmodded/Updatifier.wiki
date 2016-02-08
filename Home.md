@@ -11,6 +11,8 @@ Updatifier is not required, meaning if you download a plugin that has support fo
 
 [**Server Administrators**](https://github.com/Flibio/Updatifier/wiki/Server-Administrators)
 
+[**Configuration**](https://github.com/Flibio/Updatifier/wiki/Server-Administrators)
+
 ####How does Updatifier work?
 
 When your server starts, Updatifier searches for plugins that have added support for Updatifier. When a plugin is found, Updatifier contacts GitHub and compares the versions. If a newer version has been found, then Updatifier will notify you in the server console. If a player joins and has the permission `updatifier.notify`, they too will notified of any updates that are available.
