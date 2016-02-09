@@ -1,24 +1,12 @@
 ##Configuration
 
-Updatifier has a configuration file located in `config/Updatifier/config.conf`. Inside, you will find an option called `Blocked-Plugins`. Whenever Updatifier locates a new plugin that has Updatifier support, it is added to the list. If you wish to prevent a plugin from checking for updates, simply change `false` to `true` for the plugin you wish to block from updating.
+Updatifier has a configuration file located in `config/Updatifier/config.conf`. All of the configuration options can be found below.
 
-For example, if you wish to stop Updatifier checking for updates to [EssentialCmds](https://forums.spongepowered.org/t/8576):
+`Download-Updates` **:** Sets if Updatifier will automatically download plugin updates when they become available. Updates are downloaded to the `updates` directory. Acceptable values are either `true` or `false`. The default value is `false`.
 
-```groovy
-Blocked-Plugins {
-    Updatifier=false
-    EssentialCmds=false
-}
-```
+`Show-Changelogs` **:** Sets if Updatifier will show changelogs for plugin updates. This will only work if the plugin supports changelogs. Acceptable values are either `true` or `false`. The default value is `true`.
 
-Should be changed to
-
-```groovy
-Blocked-Plugins {
-    Updatifier=false
-    EssentialCmds=true
-}
-```
+`Blocked-Plugins` **:** A list that sets which plugins Updatifier will block the updating of. Acceptable values are either `true` or `false`. The default value for all plugins is `false`.
 
 ---
 
